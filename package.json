@@ -1,0 +1,22 @@
+{
+    "name": "namejam-app",
+    "version": "1.0.0",
+    "description": "Swipe to find the perfect name - Baby names, pet names, and more",
+    "main": "index.html",
+    "scripts": {
+      "start": "npx serve public",
+      "build": "npm run build:web && npm run build:android",
+      "build:web": "cp src/index.html public/",
+      "build:android": "cap sync && cap build android",
+      "deploy": "vercel --prod"
+    },
+    "keywords": ["names", "baby-names", "pet-names", "swipe", "tinder-style"],
+    "author": "Your Name",
+    "license": "MIT",
+    "devDependencies": {
+      "serve": "^14.2.0",
+      "@capacitor/core": "^5.0.0",
+      "@capacitor/android": "^5.0.0",
+      "@capacitor/cli": "^5.0.0"
+    }
+  }
